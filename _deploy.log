@@ -5259,3 +5259,13 @@ warning: in the working copy of '배포로그.bat', LF will be replaced by CRLF 
  52 files changed, 138 insertions(+), 110 deletions(-)
 ^C==================================================== 
  START 2026-12-08  7:05:01.21 
+[main 77e3442] dashboard update
+ 1 file changed, 73 insertions(+)
+To https://github.com/yongs024/market-daily.git
+   ea24b5f..77e3442  main -> main
+branch 'main' set up to track 'origin/main'.
+ pushed OK 
+ END   2026-12-08  7:05:07.31 
+ 
+==================================================== 
+ START 2026-12-08  7:15:01.15 
