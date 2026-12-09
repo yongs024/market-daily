@@ -50,13 +50,15 @@ details.calm{margin-bottom:2px}
 .calm-h{font-size:13px;font-weight:700;color:#4c3d95;margin:8px 0 4px}
 /* 연·월 선택 칩 (2026-12-10): 연도 한 줄에 월 칩들. 선택된 달 달력만 보인다. */
 .cpk{display:flex;flex-direction:column;gap:6px;margin:2px 0 8px}
-.cpk-y{display:flex;flex-wrap:wrap;align-items:center;gap:4px}
-.cpk-y b{font-size:13px;font-weight:800;color:var(--ink);margin-right:4px;font-variant-numeric:tabular-nums}
-.cpk-m{font-size:12.5px;padding:2px 8px;border:1px solid var(--line);border-radius:99px;color:#4a4d5e;
- cursor:pointer;user-select:none;font-variant-numeric:tabular-nums}
-.cpk-m:hover{background:#f7f6fc}
+.cpk-y{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px}
+.cpk-y b{flex:0 0 100%;font-size:13px;font-weight:800;color:var(--ink);font-variant-numeric:tabular-nums}
+.cpk-m{font-size:13px;color:#4a4d5e;cursor:pointer;user-select:none;font-variant-numeric:tabular-nums;
+ white-space:nowrap}
+.cpk-m::before{content:"";display:inline-block;box-sizing:border-box;width:12px;height:12px;
+ border:1.5px solid #9a9eb0;border-radius:50%;margin-right:5px;vertical-align:-1px}
+.cpk-m:hover{color:var(--ink)}
 .cals .calm{display:none}
-#cs-2026-08:checked ~ .cals #cm-2026-08{display:block}#cs-2026-08:checked ~ .cpk label[for="cs-2026-08"]{background:var(--ink);color:#fff;border-color:var(--ink)}#cs-2026-09:checked ~ .cals #cm-2026-09{display:block}#cs-2026-09:checked ~ .cpk label[for="cs-2026-09"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+#cs-2026-08:checked ~ .cals #cm-2026-08{display:block}#cs-2026-08:checked ~ .cpk label[for="cs-2026-08"]{color:var(--ink);font-weight:800}#cs-2026-08:checked ~ .cpk label[for="cs-2026-08"]::before{border-color:var(--ink);background:radial-gradient(var(--ink) 0 40%,transparent 45%)}#cs-2026-09:checked ~ .cals #cm-2026-09{display:block}#cs-2026-09:checked ~ .cpk label[for="cs-2026-09"]{color:var(--ink);font-weight:800}#cs-2026-09:checked ~ .cpk label[for="cs-2026-09"]::before{border-color:var(--ink);background:radial-gradient(var(--ink) 0 40%,transparent 45%)}
 .cal td.wk .d{color:#b9a5ae}
 .cal td.wk.none .d{color:#dcd2d6}
 .cal td.has .d{background:#efedfa;color:var(--ink);font-weight:700;cursor:pointer}
@@ -498,7 +500,7 @@ footer a{color:#6f61c4;text-decoration:none;margin-right:10px}
     <article class="card" style="--ac:#1c1b2e">
       <div class="card-h"><span class="badge d">사용자가 실제로 쓰는 주도주 판별 방식 확정 — [0187] 시가총액상위(통합) 전체 목록에서 [0177] &#x27;상승&#x27; 라디오로 양봉만 남기고, 거래대금순으로 재정렬한 상위10이다. [0186] 거래대금상위(통합)과는 기준 지표가 다르다([0186]=거래대금 순위 자체, 이건 시가총액 유니버스 안에서 거래대금순 정렬) — 9/16 캡처는 처음에 [0186]류 화면에 상승 필터가 걸려 있어 재요청했고, 사용자가 진짜 방식은 [0187]→[0177]이라고 정정해줬다(스킬 반영 필요).</span><h3>거래대금순 상위 10 (양봉) · 주도주</h3>
         <small>[0187]→[0177] 양봉필터 (시가총액 기준)</small></div>
-      <div class="verdict"><span class="vlbl">주도 테마</span><span class="lchip" style="--c:#4c3d95">광통신 <i>2종목</i> <b>대한광통신</b></span><span class="lchip" style="--c:#5b4cb0">반도체소부장 <i>2종목</i> <b>주성엔지니어링</b></span><span class="lchip" style="--c:#2e1f5e">반도체 <i>2종목</i> <b>SK하이닉스</b></span></div>
+      <div class="verdict"><span class="vlbl">주도 테마</span><span class="lchip" style="--c:#4c3d95">광통신 <i>2종목</i> <b>대한광통신</b></span><span class="lchip" style="--c:#2e1f5e">반도체 <i>2종목</i> <b>SK하이닉스</b></span><span class="lchip" style="--c:#5b4cb0">반도체소부장 <i>2종목</i> <b>주성엔지니어링</b></span></div>
       <table class="k7"><thead><tr><th class="rn">#</th><th>종목</th><th class="pc">등락률</th>
         <th class="vl">거래대금(억)</th><th class="th">테마</th></tr></thead><tbody><tr class="lead"><td class="rn">1</td><td class="nm">SK하이닉스<b class=lead-mark>주도주</b></td><td class="pc"><span class="up">+3.96%</span></td><td class="vl">71,621</td><td class="th"><span style="background:#2e1f5e"></span>반도체</td></tr><tr class="lead"><td class="rn">2</td><td class="nm">삼성전자</td><td class="pc"><span class="up">+2.01%</span></td><td class="vl">41,217</td><td class="th"><span style="background:#2e1f5e"></span>반도체</td></tr><tr class=""><td class="rn">3</td><td class="nm">삼성전기</td><td class="pc"><span class="up">+4.18%</span></td><td class="vl">8,813</td><td class="th"><span style="background:#2e1f5e"></span>MLCC·반도체</td></tr><tr class="lead"><td class="rn">4</td><td class="nm">대한광통신<b class=lead-mark>주도주</b></td><td class="pc"><span class="up">+14.78%</span></td><td class="vl">7,147</td><td class="th"><span style="background:#4c3d95"></span>광통신</td></tr><tr class=""><td class="rn">5</td><td class="nm">삼성전자우</td><td class="pc"><span class="up">+3.85%</span></td><td class="vl">7,029</td><td class="th"><span style="background:#2e1f5e"></span>반도체(우선주·제외)</td></tr><tr class=""><td class="rn">6</td><td class="nm">SK스퀘어</td><td class="pc"><span class="up">+1.70%</span></td><td class="vl">4,681</td><td class="th"><span style="background:#2e1f5e"></span>반도체(지주)</td></tr><tr class="lead"><td class="rn">7</td><td class="nm">빛과전자</td><td class="pc"><span class="up">+7.40%</span></td><td class="vl">3,350</td><td class="th"><span style="background:#4c3d95"></span>광통신</td></tr><tr class="lead"><td class="rn">8</td><td class="nm">주성엔지니어링<b class=lead-mark>주도주</b></td><td class="pc"><span class="up">+3.99%</span></td><td class="vl">2,200</td><td class="th"><span style="background:#5b4cb0"></span>반도체소부장</td></tr><tr class="lead"><td class="rn">9</td><td class="nm">DB하이텍</td><td class="pc"><span class="up">+8.14%</span></td><td class="vl">2,052</td><td class="th"><span style="background:#5b4cb0"></span>반도체소부장</td></tr><tr class=""><td class="rn">10</td><td class="nm">KB금융</td><td class="pc"><span class="up">+0.80%</span></td><td class="vl">1,890</td><td class="th"><span style="background:#6f61c4"></span>금융</td></tr></tbody></table>
       <p class="note"><b>판정 규칙</b> · 거래대금 상위 10(양봉만, 음봉 제외) 안에 같은 테마 2종목 이상이면 테마 성립,
