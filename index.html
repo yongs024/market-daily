@@ -457,7 +457,7 @@ footer a{color:#6f61c4;text-decoration:none;margin-right:10px}
         <span style="flex:2 1 0;font-size:11px;font-weight:800;color:#9a9eb0;letter-spacing:.05em">전일시황</span>
         <span style="flex:3 1 0;font-size:11px;font-weight:800;color:#9a9eb0;letter-spacing:.05em">금일시황</span>
       </div>
-      <div class="mchips"><div class="mchip"><span class="mc-n">코스피</span><b class="mc-v down">-1.27%</b></div><div class="mchip"><span class="mc-n">코스닥</span><b class="mc-v down">-0.67%</b></div><div class="mchip"><span class="mc-n">야간선물</span><b class="mc-v up">+2.44%</b></div><div class="mchip dash"><span class="mc-n">코스피</span><b class="mc-v">장마감전</b></div><div class="mchip dash"><span class="mc-n">코스닥</span><b class="mc-v">장마감전</b></div></div>
+      <div class="mchips"><div class="mchip"><span class="mc-n">코스피</span><b class="mc-v down">-1.27%</b></div><div class="mchip"><span class="mc-n">코스닥</span><b class="mc-v down">-0.67%</b></div><div class="mchip"><span class="mc-n">야간선물</span><b class="mc-v up">+2.44%</b></div><div class="mchip"><span class="mc-n">코스피</span><b class="mc-v up">+1.71%</b></div><div class="mchip"><span class="mc-n">코스닥</span><b class="mc-v up">+1.26%</b></div></div>
       <p class="note"><b>코스피200 야간선물</b> 829.90 (+19.80, +2.44%) — 저가 806.15 · 고가 834.30 · 주간 종가 810.10 위로 올라선 채 마감했다. 갭업 출발 가능성을 시사하지만, 갭이 크면 진입가는 오히려 불리해진다.</p>
     </article>
 
@@ -491,15 +491,36 @@ footer a{color:#6f61c4;text-decoration:none;margin-right:10px}
     </article>
 
     
-    <div class="pending"><div class="ic">🕒</div>
-      <b>아직 장이 끝나지 않았습니다</b>
-      <p>아침 갱신(12/10 07:3x). 미국 지수·대표주(Yahoo)·업종(Finviz)·야간선물(eSignal) 수집. 한경 기사·개별 사유는 미수집. 경고: 수급 종가베팅 데이터 기준일이 2026-09-18로 2개월 넘게 갱신되지 않았다.</p></div>
-
-    <div class="card slot"><div class="card-h"><span class="badge w">대기</span><h3>마감 후 자동 수집</h3></div><ul class="slotlist"><li>코스피·코스닥 종가 / 등락률 / 120일 위치 / 트리거</li><li>0177 거래대금 상위 10 + 테마 분류</li><li>테마가 오르내린 이유</li><li>코스피200 주간선물</li></ul><p class="note">지금도 자동으로 걷히는 항목이다. 마감 후 실행하면 바로 채워진다.</p></div>
+    <article class="card" style="--ac:#8478d3">
+      <div class="card-h"><span class="badge a">마감</span><h3>지수 · 선물</h3>
+        <small>2026-12-10 15:30</small></div>
+      <ul class="idxl"><li><span>코스피</span><b>5,351.09</b><span class="up">+1.71%</span><i class="gap">-43%</i></li><li><span>코스닥</span><b>733.78</b><span class="up">+1.26%</span><i class="gap">-29%</i></li><li><span>코스피200</span><b>823.90</b><span class="up">+1.88%</span></li></ul>
+      <div class="rng" style="margin-top:14px;padding-top:11px;border-top:1px solid var(--line)">
+        <div class="rng-lbl" style="margin:0"><span>코스피200 주간선물</span>
+          <b>819.05 (+15.90, +1.98%)</b></div>
+      </div>
+      <p class="note">eSignal 주간선물 <b>819.05(+15.90, +1.98%)</b>, 시가 828.90·고가 833.90·저가 806.55, 전일종가 803.15 (15:45 갱신, 추정 도출값). 갭은 시가 vs 전일종가 = <b>+3.21% 갭업</b>이었고 장중 806.55까지 밀렸다가 일부 회복했다. 803.15+15.90=819.05 역산 일치. <b>불일치</b> — 어제 기록한 종가는 810.05인데 오늘 표기 전일종가는 803.15(6.90 차이). 표기값 그대로 둔다. 어제 기록 기준이면 갭은 +2.33%다. 실현변동성 33.55(활발 구간).</p>
+    </article>
 
     
 
-    <div class="card slot"><div class="card-h"><span class="badge w">대기</span><h3>전망 대조</h3></div><ul class="slotlist"><li>코스피 시가 — +1.5%~+4.0% 갭업으로 연다</li><li>SK하이닉스 — 시가보다 낮게 마감한다 (SOX +2% 밤 규칙)</li><li>반도체대형주 — 반등으로 상위10에 성립한다</li><li>보안/양자 — 상위10에서 성립하지 못한다 (미국 소프트웨어 -2.78%)</li></ul><p class="note">전망과 실제를 같은 날짜에 나란히 남겨야 적중률이 계산된다.</p></div>
+    <div class="card slot"><div class="card-h"><span class="badge w">대기</span><h3>인포스탁 테마 미수집</h3></div><ul class="slotlist"><li>테마별 등락률 · 거래대금</li><li>테마가 오르내린 이유</li></ul><p class="note">인포스탁 Daily 특징테마 당일분은 17:30~18:00쯤 올라온다 — 16:1x 시점엔 아직 없어 대기. 거래대금 상위10은 0177 봇 파일(12/10)이 없고 티마 캡처도 없어 대기. 테마 성립·주도주 판정은 저녁 캡처 보강 후 채운다.</p></div>
+
+    
+
+    <article class="card" style="--ac:#2e1f5e">
+      <div class="card-h"><span class="badge a">관전포인트</span><h3>오늘 정리</h3></div>
+      <ul class="watch"><li><b>전일 하락을 되돌렸다 — 코스피 +1.71%·코스닥 +1.26%.</b> 코스피 시가 5,424.23(+3.10%) → 고가 5,445.97 → 저가 5,292.49 → 종가 5,351.09. 코스닥 733.78, 코스피200 823.90(+1.88%). 주간선물 819.05(+1.98%, +3.21% 갭업, 추정치). 120일 고점 대비 코스피 -43.0%·코스닥 -28.9%, 신고가 트리거 없음.</li><li><b>갭업 뒤 밀린 날이다.</b> 지수·반도체 대형주 모두 시가보다 낮게 끝났다. SK하이닉스 시가 대비 -2.31%(전일 대비 +3.17%), 삼성전자 시가 190,000 → 186,900. SOX +2% 밤 시가 추격 금지 규칙이 또 맞았다.</li><li><b>주도테마·주도주는 대기.</b> 0177 봇 파일(12/10)이 없고 티마 캡처도 없다. 인포스탁은 17:30 이후 게시. 저녁 [0177](날짜 12/10·상승·거래대금순) + 티마 캡처를 주면 상위10·성립·채점 2건을 채운다.</li></ul>
+    </article>
+
+    
+
+    <article class="card" style="--ac:#f5a623">
+      <div class="card-h"><span class="badge b">대조</span><h3>아침 전망 vs 실제</h3>
+        <small>2/2 적중</small></div>
+      <div class="vds"><article class="vd hit"><div class="vd-h"><b>코스피 시가 — +1.5%~+4.0% 갭업으로 연다</b><span class="vb hit">적중</span></div><dl class="vd-b"><div><dt>전망</dt><dd><b>코스피 시가는 전일 종가(5,260.88) 대비 +1.5%~+4.0%(5,339.8~5,471.3)에서 열릴 것으로 본다.</b> 야간선물이 +2.44%(829.90)로 끝났고 SOX도 +3.29%였다. 최근 사흘(12/4·12/7·12/9) 시가는 야간선물 폭의 1.2~1.9배로 열렸다. <b>판정 기준 — 시가가 5,339.8~5,471.3 안이면 적중.</b> +1.5% 아래면 반등이 시가에 덜 반영된 날, +4% 위면 반도체 재료가 과열로 붙은 날이다.</dd></div><div><dt>실제</dt><dd><b>적중 — 코스피 시가 5,424.23(+3.10%)으로 범위 5,339.8~5,471.3 안에서 열렸다.</b> 전일 종가 5,260.88 기준(5,260.88×1.031=5,424.0 역산 일치). 장중 고가 5,445.97 뒤 저가 5,292.49까지 밀렸다가 종가 5,351.09(+1.71%)로 끝났다(Yahoo).</dd></div></dl><p class="note">야간선물 +2.44% 대비 시가 갭은 약 1.27배로 최근 사흘 배수(1.2~1.9배) 범위 안이다. 다만 시가→종가 -1.35%로 갭업분의 절반 가까이를 장중에 반납했다.</p></article><article class="vd hit"><div class="vd-h"><b>SK하이닉스 — 시가보다 낮게 마감한다 (SOX +2% 밤 규칙)</b><span class="vb hit">적중</span></div><dl class="vd-b"><div><dt>전망</dt><dd><b>SK하이닉스는 종가가 시가보다 낮을 것으로 본다.</b> SOX +2% 이상 밤의 1년 실측은 하이닉스 시가→종가 평균 -0.63%였고 12/4(SOX +3.90%)도 시가 대비 -9.66%였다. 오늘은 마이크론 +11.11%로 시가가 높게 뜰 가능성이 커 규칙이 그대로 적용되는 자리다. <b>판정 기준 — 하이닉스 종가 < 시가면 적중.</b> 시가 위로 마감하면 재료가 규칙을 이긴 날로 기록하고, 그때도 시가 추격 대신 눌림 확인 후 접근이 원칙이다.</dd></div><div><dt>실제</dt><dd><b>적중 — SK하이닉스 시가 1,298,000 → 종가 1,268,000(시가 대비 -2.31%).</b> 전일 종가 1,229,000 대비로는 +3.17%(1,229,000×1.0317≈1,268,000 역산 일치). 고가 1,312,000·저가 1,250,000(Yahoo).</dd></div></dl><p class="note">SOX +2% 밤 규칙(시가 추격 금지) 그대로 맞았다. 전일 대비로는 올랐지만 시가에 산 사람은 손실이다 — 상승 마감 ≠ 시가 매수 이익.</p></article><article class="vd na"><div class="vd-h"><b>반도체대형주 — 반등으로 상위10에 성립한다</b><span class="vb na">해당없음</span></div><dl class="vd-b"><div><dt>전망</dt><dd><b>반도체대형주는 오늘 상승 상위10에 2종목 이상 들어 성립할 것으로 본다.</b> 12/9에 4종목이 모두 하락해 불성립이었고, 밤사이 SOX +3.29%·MU +11.11%·야간선물 +2.44%로 반등 신호가 강하다. <b>판정 기준 — 마감 상승 상위10(우선주 제외)에 SK하이닉스·삼성전자·삼성전기·SK스퀘어 중 2종목 이상이면 적중.</b> 1종목 이하면 시가 갭업 뒤 차익 매물에 종가가 꺾인 날로 기록한다.</dd></div><div><dt>실제</dt><dd><b>판정 보류 — 거래대금 상위10 미확보.</b> 4종목은 모두 상승 마감했다(Yahoo 종가): SK하이닉스 +3.17%, 삼성전자 186,900(+2.47%), 삼성전기 975,000(+2.96%), SK스퀘어 744,000(+0.95%). 상승 필터는 통과하지만 거래대금 순위는 0177·티마 없이 알 수 없다.</dd></div></dl><p class="note">저녁 [0177]·티마 캡처로 채점한다. 4종목 모두 시가보다 낮게 끝났다(갭업 뒤 밀림).</p></article><article class="vd na"><div class="vd-h"><b>보안/양자 — 상위10에서 성립하지 못한다 (미국 소프트웨어 -2.78%)</b><span class="vb na">해당없음</span></div><dl class="vd-b"><div><dt>전망</dt><dd><b>보안/양자는 오늘 상위10에 1종목 이하로 들어 성립하지 못할 것으로 본다.</b> 미국 소프트웨어 인프라가 -2.78%로 전날 보안주 급등을 반납했고, 국내 보안/양자는 12/7 4종목에서 12/9 2종목으로 줄었다. <b>판정 기준 — 상위10에 보안/양자 2종목 미만이면 적중.</b> 2종목 이상 들면 국내 자체 재료로 이어진 날이라 4일째 성립으로 기록한다.</dd></div><div><dt>실제</dt><dd><b>판정 보류 — 거래대금 상위10 미확보.</b> 0177 봇 파일·티마 캡처가 없어 보안/양자 종목의 상위10 진입 여부를 확인할 수 없다.</dd></div></dl><p class="note">저녁 캡처로 채점한다. 추측으로 채우지 않았다.</p></article></div>
+      <p class="note">이 대조가 쌓여야 적중률을 말할 수 있다. 오늘이 <b>표본 1건</b>이다.</p>
+    </article>
   </div>
 
   </div>
