@@ -457,7 +457,7 @@ footer a{color:#6f61c4;text-decoration:none;margin-right:10px}
         <span style="flex:2 1 0;font-size:11px;font-weight:800;color:#9a9eb0;letter-spacing:.05em">전일시황</span>
         <span style="flex:3 1 0;font-size:11px;font-weight:800;color:#9a9eb0;letter-spacing:.05em">금일시황</span>
       </div>
-      <div class="mchips"><div class="mchip"><span class="mc-n">코스피</span><b class="mc-v down">-2.36%</b></div><div class="mchip"><span class="mc-n">코스닥</span><b class="mc-v up">+0.86%</b></div><div class="mchip"><span class="mc-n">야간선물</span><b class="mc-v down">-1.59%</b></div><div class="mchip dash"><span class="mc-n">코스피</span><b class="mc-v">장마감전</b></div><div class="mchip dash"><span class="mc-n">코스닥</span><b class="mc-v">장마감전</b></div></div>
+      <div class="mchips"><div class="mchip"><span class="mc-n">코스피</span><b class="mc-v down">-2.36%</b></div><div class="mchip"><span class="mc-n">코스닥</span><b class="mc-v up">+0.86%</b></div><div class="mchip"><span class="mc-n">야간선물</span><b class="mc-v down">-1.59%</b></div><div class="mchip"><span class="mc-n">코스피</span><b class="mc-v up">+0.59%</b></div><div class="mchip"><span class="mc-n">코스닥</span><b class="mc-v down">-1.08%</b></div></div>
       <p class="note"><b>코스피200 야간선물</b> 748.10 (-12.10, -1.59%) — 저가 747.85 · 고가 766.55 · 주간 종가 760.20 아래로 밀린 채 마감했다. 갭다운 출발 가능성을 시사한다 — 시가 추격·물타기보다 시가 이후 흐름을 먼저 본다.</p>
     </article>
 
@@ -491,15 +491,55 @@ footer a{color:#6f61c4;text-decoration:none;margin-right:10px}
     </article>
 
     
-    <div class="pending"><div class="ic">🕒</div>
-      <b>아직 장이 끝나지 않았습니다</b>
-      <p>아침 갱신(12/16 08:5x — 예약 실행이 08:51에 시작돼 07:00 데드라인을 놓쳤다). 미국 지수·대표주(Yahoo)·업종(Finviz)·야간선물(eSignal) 수집. 한경 기사·개별 사유·day_gainers 미수집. 12/10~12/15 상위10·티마 미확보. 경고: 수급 종가베팅 데이터 기준일이 2026-09-18이다(약 3개월 밀림 — 3_장후.bat 확인 필요).</p></div>
+    <article class="card" style="--ac:#8478d3">
+      <div class="card-h"><span class="badge a">마감</span><h3>지수 · 선물</h3>
+        <small>2026-12-16 15:30</small></div>
+      <ul class="idxl"><li><span>코스피</span><b>5,039.69</b><span class="up">+0.59%</span><i class="gap">-45%</i></li><li><span>코스닥</span><b>732.52</b><span class="down">-1.08%</span><i class="gap">-25%</i></li><li><span>코스피200</span><b>771.85</b><span class="up">+0.78%</span></li></ul>
+      <div class="rng" style="margin-top:14px;padding-top:11px;border-top:1px solid var(--line)">
+        <div class="rng-lbl" style="margin:0"><span>코스피200 주간선물</span>
+          <b>765.45 (+5.25, +0.69%)</b></div>
+      </div>
+      <p class="note">eSignal 주간선물 <b>765.45(+5.25, +0.69%)</b>, 시가 744.75·고가 772.20·저가 734.35, 전일종가 760.20 (갱신 15:45, 추정 도출값). 갭은 시가 vs 전일종가 = <b>-2.03% 갭다운</b>으로 열린 뒤 장중 저가 734.35(-3.40%)에서 반등해 상승 마감했다. 760.20+5.25=765.45 역산 일치, 전일종가가 12/15 기록 760.20과 일치. 실현변동성 37.44(활발 구간).</p>
+    </article>
 
-    <div class="card slot"><div class="card-h"><span class="badge w">대기</span><h3>마감 후 자동 수집</h3></div><ul class="slotlist"><li>코스피·코스닥 종가 / 등락률 / 120일 위치 / 트리거</li><li>0177 거래대금 상위 10 + 테마 분류</li><li>테마가 오르내린 이유</li><li>코스피200 주간선물</li></ul><p class="note">지금도 자동으로 걷히는 항목이다. 마감 후 실행하면 바로 채워진다.</p></div>
+    
+    <article class="card" style="--ac:#1c1b2e">
+      <div class="card-h"><span class="badge d">대기 — [0177] 봇 파일(2026-12-16.json) 없음(data/market 최신 파일이 2026-08-27), 사용자 캡처 없음</span><h3>거래대금순 상위 10 (양봉) · 주도주</h3>
+        <small>대기 — 상위10·티마 소스 없음</small></div>
+      <div class="verdict"><span class="vlbl">주도 테마</span></div>
+      <table class="k7"><thead><tr><th class="rn">#</th><th>종목</th><th class="pc">등락률</th>
+        <th class="vl">거래대금(억)</th><th class="th">테마</th></tr></thead><tbody></tbody></table>
+      <p class="note"><b>판정 규칙</b> · 거래대금 상위 10(양봉만, 음봉 제외) 안에 같은 테마 2종목 이상이면 테마 성립,
+        그 안 거래대금 1위 딱 하나가 주도주.
+        <br>
+        캡처 시각 · 대기 — 캡처 없음<br>
+        <b>주의</b> · 16:1x 기준 [0177]·티마 데이터가 없어 비워 둔다. 캡처를 받으면 [0177]과 티마를 합쳐 상위10을 다시 세운다([0177]은 상승 필터라 하락 대형주가 빠진다).</p>
+    </article>
+
+    <article class="card" style="--ac:#5b4cb0">
+      <div class="card-h"><span class="badge a">세부</span><h3>테마별 종목</h3></div>
+      <table class="k7 tgt"><tbody></tbody></table>
+      <p class="note">테마 안 순서는 상승률 내림차순. 진한 줄이 상위 10 진입 종목.<br>
+        장중에 캡처한 테마 데이터는 가격·등락률이 종가와 조금 다르다.</p>
+    </article>
+
+    <div class="card slot"><div class="card-h"><span class="badge w">대기</span><h3>인포스탁 테마 미수집</h3></div><ul class="slotlist"><li>테마별 등락률 · 거래대금</li><li>테마가 오르내린 이유</li></ul><p class="note"><b>주도테마 판정 대기.</b> 거래대금 상위10 소스([0177] 봇 파일·티마 캡처)가 없다. 인포스탁은 등락률만 주므로 성립 판정에 쓰지 않는다. 인포스탁 특징테마 당일분은 17:30 이후 게시 예정.</p></div>
 
     
 
-    <div class="card slot"><div class="card-h"><span class="badge w">대기</span><h3>전망 대조</h3></div><ul class="slotlist"><li>코스피 시가 — -1.0%~-2.5% 갭다운으로 연다</li><li>SK하이닉스 — 시가보다 종가가 높다 (SOX 보합 밤)</li><li>로봇 — 상위10에 2종목 이상 든다</li><li>원전 — 두산에너빌리티가 상승 마감한다</li></ul><p class="note">전망과 실제를 같은 날짜에 나란히 남겨야 적중률이 계산된다.</p></div>
+    <article class="card" style="--ac:#2e1f5e">
+      <div class="card-h"><span class="badge a">관전포인트</span><h3>오늘 정리</h3></div>
+      <ul class="watch"><li><b>갭다운 뒤 반등 — 코스피 +0.59%·코스닥 -1.08%.</b> 코스피 시가 4,883.31(-2.53%) → 저가 4,862.12 → 종가 5,039.69. 코스닥 731.76 → 732.52(-1.08%). 코스피200 771.85(+0.78%). 주간선물 765.45(+0.69%, -2.03% 갭다운, 추정치). 120일 고점 대비 코스피 -45.1%·코스닥 -24.6%, 신고가 트리거 없음.</li><li><b>반도체 대형주가 시가 저점에서 끌어올렸다.</b> SK하이닉스 1,176,000(+1.82%, 시가 대비 +5.95%), 삼성전자 174,000(+1.34%). 전일과 반대로 대형주가 지수를 받쳤다.</li><li><b>코스닥은 반대로 밀렸다 — 로봇 차익실현.</b> 레인보우로보틱스 560,000(-8.05%), 현대모비스 -1.80%. 원전은 두산에너빌리티 +1.05%·한전기술 +3.02%로 올랐다.</li><li><b>주도테마·주도주는 대기다.</b> 자동매매 봇 [0177] 파일과 티마 캡처가 모두 없다. 인포스탁 특징테마는 17:30 이후 게시 예정.</li></ul>
+    </article>
+
+    
+
+    <article class="card" style="--ac:#f5a623">
+      <div class="card-h"><span class="badge b">대조</span><h3>아침 전망 vs 실제</h3>
+        <small>2/3 적중</small></div>
+      <div class="vds"><article class="vd miss"><div class="vd-h"><b>코스피 시가 — -1.0%~-2.5% 갭다운으로 연다</b><span class="vb miss">빗나감</span></div><dl class="vd-b"><div><dt>전망</dt><dd><b>코스피 시가는 전일 종가(5,010.04) 대비 -1.0%~-2.5%(4,884.8~4,959.9)에서 열릴 것으로 본다.</b> 야간선물이 -1.59%(748.10)로 저점 마감했고 다우 -1.62%·S&P -1.30%다. 12/15엔 시가가 야간선물 폭의 0.55배로 얕았지만 그 전엔 1.2~2.7배였다. <b>판정 기준 — 시가가 4,884.8~4,959.9 안이면 적중.</b> -1% 위면 전일 장중 투매(-4.51%)로 악재가 선반영된 날이고, -2.5% 아래면 투매가 이어지는 날이라 저점 매수를 미룬다.</dd></div><div><dt>실제</dt><dd><b>빗나감(근소) — 코스피 시가 4,883.31(-2.53%)로 범위 하단 4,884.8보다 1.5pt 깊게 열렸다.</b> 전일 종가 5,010.04 기준. 이후 저가 4,862.12(-2.95%)를 찍고 반등해 5,039.69(+0.59%)로 상승 마감했다(Yahoo).</dd></div></dl><p class="note">시가가 야간선물(-1.59%)의 1.59배로 열려 '1.2~2.7배' 패턴으로 돌아왔다(12/15의 0.55배는 예외였다). 범위를 0.03%p 벗어난 경계 빗나감. 시가 저점 뒤 종가 플러스 — fore의 '-2.5% 아래면 저점 매수를 미룬다'는 이날은 과했다.</p></article><article class="vd hit"><div class="vd-h"><b>SK하이닉스 — 시가보다 종가가 높다 (SOX 보합 밤)</b><span class="vb hit">적중</span></div><dl class="vd-b"><div><dt>전망</dt><dd><b>SK하이닉스는 시가보다 높게 끝날 것으로 본다.</b> SOX가 -0.52%로 보합 밤이고 MU +0.49%·AMD +1.78%가 올랐다. 1년 실측에서 보합 밤이 데이트레이드 승률 67%로 가장 좋았다. <b>판정 기준 — 종가 ≥ 시가면 적중.</b> 시가 아래로 끝나면 지수 갭다운(야간선물 -1.59%)이 종목 신호를 덮은 날이라 당일 매수를 접는다.</dd></div><div><dt>실제</dt><dd><b>적중 — SK하이닉스 시가 1,110,000 → 종가 1,176,000(시가 대비 +5.95%).</b> 전일 대비 +1.82%(1,155,000 기준), 고가 1,199,000·저가 1,101,000. Yahoo KRX 일봉.</dd></div></dl><p class="note">지수 갭다운(야간선물 -1.59%)에도 SOX 보합 밤 데이트레이드 규칙이 맞았다. 삼성전자도 167,500 → 174,000(+1.34%)으로 같은 모양.</p></article><article class="vd na"><div class="vd-h"><b>로봇 — 상위10에 2종목 이상 든다</b><span class="vb na">해당없음</span></div><dl class="vd-b"><div><dt>전망</dt><dd><b>로봇은 오늘 상승 상위10에 2종목 이상 들어 성립할 것으로 본다.</b> 레인보우로보틱스가 12/15 하락장에서 +7.98%로 올랐고 TSLA도 +1.00%로 이틀째 올랐다. <b>판정 기준 — 마감 상승 상위10에 같은 테마 2종목 이상이면 적중.</b> 1종목 이하면 레인보우 단독 강세로 기록하고 테마 추격은 하지 않는다.</dd></div><div><dt>실제</dt><dd><b>대기 — 상위10 소스가 없다.</b> 다만 레인보우로보틱스 560,000(-8.05%, 고가 618,000 → 저가 550,000)·현대모비스 382,000(-1.80%)로 둘 다 하락 마감해 [0177] 상승 상위10 기준으로는 로봇 2종목 성립이 어렵다(Yahoo).</dd></div></dl><p class="note">자동매매 봇 [0177] 파일과 티마 캡처가 없어 공식 채점은 보류한다. 대표 2종목이 모두 하락이라 실질적으로는 빗나감 쪽이다 — 다른 로봇주가 상위10에 2개 들었는지는 캡처로 확인해야 한다.</p></article><article class="vd hit"><div class="vd-h"><b>원전 — 두산에너빌리티가 상승 마감한다</b><span class="vb hit">적중</span></div><dl class="vd-b"><div><dt>전망</dt><dd><b>두산에너빌리티는 오늘 전일 종가(47,800)보다 높게 끝날 것으로 본다.</b> CEG가 12/14 +4.32%·12/15 +2.79%로 이틀 연속 올랐고 독립발전 업종이 +1.92%로 2위다. 다만 12/15엔 CEG 강세에도 -1.65%로 밀렸다. <b>판정 기준 — 종가 > 47,800이면 적중.</b> 못 미치면 미국 전력주 강세가 국내로 번지지 않는 구간이라 원전 테마 비중을 줄인다.</dd></div><div><dt>실제</dt><dd><b>적중 — 두산에너빌리티 48,300(+1.05%)으로 47,800 위에서 끝났다.</b> 시가 46,350(-3.03%) → 저가 45,850 → 고가 48,800. 한전기술 78,400(+3.02%)도 상승(Yahoo).</dd></div></dl><p class="note">CEG 이틀째 강세가 이번엔 국내로 넘어왔다. 단 갭다운 뒤 반등이라 시가 매수 기준이면 +4.2%였다 — 원전 성립 여부는 상위10을 받아야 안다(거래대금 성립 ≠ 상승).</p></article></div>
+      <p class="note">이 대조가 쌓여야 적중률을 말할 수 있다. 오늘이 <b>표본 1건</b>이다.</p>
+    </article>
   </div>
 
   </div>
