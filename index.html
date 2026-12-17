@@ -457,7 +457,7 @@ footer a{color:#6f61c4;text-decoration:none;margin-right:10px}
         <span style="flex:2 1 0;font-size:11px;font-weight:800;color:#9a9eb0;letter-spacing:.05em">전일시황</span>
         <span style="flex:3 1 0;font-size:11px;font-weight:800;color:#9a9eb0;letter-spacing:.05em">금일시황</span>
       </div>
-      <div class="mchips"><div class="mchip"><span class="mc-n">코스피</span><b class="mc-v up">+0.59%</b></div><div class="mchip"><span class="mc-n">코스닥</span><b class="mc-v down">-1.08%</b></div><div class="mchip"><span class="mc-n">야간선물</span><b class="mc-v up">+3.38%</b></div><div class="mchip dash"><span class="mc-n">코스피</span><b class="mc-v">장마감전</b></div><div class="mchip dash"><span class="mc-n">코스닥</span><b class="mc-v">장마감전</b></div></div>
+      <div class="mchips"><div class="mchip"><span class="mc-n">코스피</span><b class="mc-v up">+0.59%</b></div><div class="mchip"><span class="mc-n">코스닥</span><b class="mc-v down">-1.08%</b></div><div class="mchip"><span class="mc-n">야간선물</span><b class="mc-v up">+3.38%</b></div><div class="mchip"><span class="mc-n">코스피</span><b class="mc-v up">+2.26%</b></div><div class="mchip"><span class="mc-n">코스닥</span><b class="mc-v up">+1.49%</b></div></div>
       <p class="note"><b>코스피200 야간선물</b> 791.30 (+25.85, +3.38%) — 저가 764.10 · 고가 794.05 · 주간 종가 765.45 위로 올라선 채 마감했다. 갭업 출발 가능성을 시사하지만, 갭이 크면 진입가는 오히려 불리해진다.</p>
     </article>
 
@@ -491,15 +491,55 @@ footer a{color:#6f61c4;text-decoration:none;margin-right:10px}
     </article>
 
     
-    <div class="pending"><div class="ic">🕒</div>
-      <b>아직 장이 끝나지 않았습니다</b>
-      <p>아침 갱신(12/17 07:2x, 예약 작업이 12/16 아침 이후 돌지 않아 직접 갱신). 미국 지수·대표주(Yahoo)·업종(Finviz)·야간선물(eSignal) 수집. 한경 기사·개별 사유는 미수집. 12/10~12/16 상위10 미확보. 경고: 수급 종가베팅 데이터 기준일이 2026-09-18이다.</p></div>
+    <article class="card" style="--ac:#8478d3">
+      <div class="card-h"><span class="badge a">마감</span><h3>지수 · 선물</h3>
+        <small>2026-12-17 15:30</small></div>
+      <ul class="idxl"><li><span>코스피</span><b>5,153.66</b><span class="up">+2.26%</span><i class="gap">-42%</i></li><li><span>코스닥</span><b>743.46</b><span class="up">+1.49%</span><i class="gap">-20%</i></li><li><span>코스피200</span><b>790.84</b><span class="up">+2.46%</span></li></ul>
+      <div class="rng" style="margin-top:14px;padding-top:11px;border-top:1px solid var(--line)">
+        <div class="rng-lbl" style="margin:0"><span>코스피200 주간선물</span>
+          <b>784.70 (+19.25, +2.51%)</b></div>
+      </div>
+      <p class="note">eSignal 주간선물 <b>784.70(+19.25, +2.51%)</b>, 시가 789.60·고가 793.20·저가 775.80, 전일종가 765.45 (갱신 15:45, 추정 도출값). 갭은 시가 vs 전일종가 = <b>+3.15% 갭상승</b>으로 열렸지만 종가는 시가보다 4.90pt 낮았다. 765.45+19.25=784.70 역산 일치, 전일종가가 12/16 기록 765.45와 일치. 야간선물 종가 791.30보다 6.6pt 낮게 끝났다. 실현변동성 27.62(활발).</p>
+    </article>
 
-    <div class="card slot"><div class="card-h"><span class="badge w">대기</span><h3>마감 후 자동 수집</h3></div><ul class="slotlist"><li>코스피·코스닥 종가 / 등락률 / 120일 위치 / 트리거</li><li>0177 거래대금 상위 10 + 테마 분류</li><li>테마가 오르내린 이유</li><li>코스피200 주간선물</li></ul><p class="note">지금도 자동으로 걷히는 항목이다. 마감 후 실행하면 바로 채워진다.</p></div>
+    
+    <article class="card" style="--ac:#1c1b2e">
+      <div class="card-h"><span class="badge d">대기 — [0177] 봇 파일(2026-12-17.json) 없음(data/market 최신 파일이 2026-08-27), 사용자 캡처 없음</span><h3>거래대금순 상위 10 (양봉) · 주도주</h3>
+        <small>대기 — 상위10·티마 소스 없음</small></div>
+      <div class="verdict"><span class="vlbl">주도 테마</span></div>
+      <table class="k7"><thead><tr><th class="rn">#</th><th>종목</th><th class="pc">등락률</th>
+        <th class="vl">거래대금(억)</th><th class="th">테마</th></tr></thead><tbody></tbody></table>
+      <p class="note"><b>판정 규칙</b> · 거래대금 상위 10(양봉만, 음봉 제외) 안에 같은 테마 2종목 이상이면 테마 성립,
+        그 안 거래대금 1위 딱 하나가 주도주.
+        <br>
+        캡처 시각 · 대기 — 캡처 없음<br>
+        <b>주의</b> · 16:1x 기준 [0177]·티마 데이터가 없어 비워 둔다. 캡처를 받으면 [0177]과 티마를 합쳐 상위10을 다시 세운다([0177]은 상승 필터라 하락 대형주가 빠진다).</p>
+    </article>
+
+    <article class="card" style="--ac:#5b4cb0">
+      <div class="card-h"><span class="badge a">세부</span><h3>테마별 종목</h3></div>
+      <table class="k7 tgt"><tbody></tbody></table>
+      <p class="note">테마 안 순서는 상승률 내림차순. 진한 줄이 상위 10 진입 종목.<br>
+        장중에 캡처한 테마 데이터는 가격·등락률이 종가와 조금 다르다.</p>
+    </article>
+
+    <div class="card slot"><div class="card-h"><span class="badge w">대기</span><h3>인포스탁 테마 미수집</h3></div><ul class="slotlist"><li>테마별 등락률 · 거래대금</li><li>테마가 오르내린 이유</li></ul><p class="note"><b>주도테마 판정 대기.</b> 거래대금 상위10 소스([0177] 봇 파일·티마 캡처)가 없다. 인포스탁은 등락률만 주므로 성립 판정에 쓰지 않는다. 인포스탁 특징테마 당일분은 17:30 이후 게시 예정.</p></div>
 
     
 
-    <div class="card slot"><div class="card-h"><span class="badge w">대기</span><h3>전망 대조</h3></div><ul class="slotlist"><li>코스피 시가 — +3.5%~+6.0% 갭상승으로 연다</li><li>SK하이닉스 — 종가가 시가보다 낮다</li><li>반도체소부장 — 상위10에 2종목 이상 든다</li><li>전력기기 — 상위10에 2종목 이상 든다</li></ul><p class="note">전망과 실제를 같은 날짜에 나란히 남겨야 적중률이 계산된다.</p></div>
+    <article class="card" style="--ac:#2e1f5e">
+      <div class="card-h"><span class="badge a">관전포인트</span><h3>오늘 정리</h3></div>
+      <ul class="watch"><li><b>갭상승 뒤 밀림 — 코스피 +2.26%·코스닥 +1.49%.</b> 코스피 시가 5,192.30(+3.03%)=고가 → 저가 5,103.24 → 종가 5,153.66. 코스닥 741.91 → 743.46(+1.49%). 코스피200 790.84(+2.46%). 주간선물 784.70(+2.51%, +3.15% 갭상승, 추정치). 120일 고점 대비 코스피 -42.3%·코스닥 -20.0%, 신고가 트리거 없음.</li><li><b>반도체 대형주는 올랐지만 시가가 고점권이었다.</b> SK하이닉스 1,224,000(+4.08%, 시가 대비 -1.29%), 삼성전자 179,000(+2.87%, 시가 대비 -0.94%). SOX +5.99% 밤 뒤 시가 추격 금지 규칙과 같은 결과.</li><li><b>주도테마·주도주는 대기다.</b> 자동매매 봇 [0177] 파일과 티마 캡처가 모두 없다. 인포스탁 특징테마는 17:30 이후 게시 예정.</li></ul>
+    </article>
+
+    
+
+    <article class="card" style="--ac:#f5a623">
+      <div class="card-h"><span class="badge b">대조</span><h3>아침 전망 vs 실제</h3>
+        <small>1/2 적중</small></div>
+      <div class="vds"><article class="vd miss"><div class="vd-h"><b>코스피 시가 — +3.5%~+6.0% 갭상승으로 연다</b><span class="vb miss">빗나감</span></div><dl class="vd-b"><div><dt>전망</dt><dd><b>코스피 시가는 전일 종가(5,039.69) 대비 +3.5%~+6.0%(5,216.1~5,342.1)에서 열릴 것으로 본다.</b> 야간선물이 +3.38%(791.30)로 끝났고 SOX +5.99%다. 최근 시가는 야간선물 폭의 1.2~1.9배로 열렸다. <b>판정 기준 — 시가가 5,216.1~5,342.1 안이면 적중.</b> 아래면 원/달러 급등(+2.40%) 등 외국인 매도가 눌렀다는 뜻이고, 위면 반도체 쏠림이 선물보다 더 강한 날이다.</dd></div><div><dt>실제</dt><dd><b>빗나감 — 코스피 시가 5,192.30(+3.03%)으로 범위 하단 5,216.1보다 23.8pt 낮게 열렸다.</b> 전일 종가 5,039.69 기준. 시가가 곧 고가였고 저가 5,103.24까지 밀린 뒤 5,153.66(+2.26%)로 마감했다(Yahoo).</dd></div></dl><p class="note">시가가 야간선물(+3.38%)의 0.90배로 열려 '1.2~1.9배' 패턴보다 얕았다. fore가 짚은 원/달러 급등 같은 외국인 매도 압력 쪽이 맞은 날로 보이나, 수급 데이터로 확인한 것은 아니다.</p></article><article class="vd hit"><div class="vd-h"><b>SK하이닉스 — 종가가 시가보다 낮다</b><span class="vb hit">적중</span></div><dl class="vd-b"><div><dt>전망</dt><dd><b>SK하이닉스는 종가가 시가보다 낮을 것으로 본다.</b> SOX +5% 이상이었던 12/4·12/14 밤에 둘 다 시가 후 되밀렸고, 오늘은 갭상승 폭이 커 차익 매물이 나오기 쉽다. <b>판정 기준 — 종가 < 시가면 적중.</b> 종가가 시가 위면 갭 이후에도 매수가 이어진 날이다.</dd></div><div><dt>실제</dt><dd><b>적중 — SK하이닉스 시가 1,240,000 → 종가 1,224,000(시가 대비 -1.29%).</b> 전일 대비로는 +4.08%(1,176,000 기준). 고가 1,244,000·저가 1,208,000(Yahoo). 삼성전자도 시가 180,700 → 종가 179,000(+2.87%)으로 같은 모양.</dd></div></dl><p class="note">SOX +5% 이상 밤 시가 추격 금지 규칙이 12/4·12/14에 이어 또 맞았다. 전일 대비로는 크게 올랐으니 '보유분 시가 매도'가 정답이었던 날.</p></article><article class="vd na"><div class="vd-h"><b>반도체소부장 — 상위10에 2종목 이상 든다</b><span class="vb na">해당없음</span></div><dl class="vd-b"><div><dt>전망</dt><dd><b>반도체소부장은 오늘 상승 상위10에 2종목 이상 들어 성립할 것으로 본다.</b> 미국 반도체 장비 +5.84%·전자부품 +6.36%로 대형주보다 장비·부품이 더 올랐다. <b>판정 기준 — 마감 상승 상위10에 같은 테마 2종목 이상이면 적중.</b> 1종목 이하면 대형주만 오른 날로 기록한다.</dd></div><div><dt>실제</dt><dd><b>채점 대기 — 거래대금 상위10 소스가 없다.</b> [0177] 봇 파일·티마 캡처 모두 없음.</dd></div></dl><p class="note">캡처를 받으면 채점한다. 대형 반도체(하이닉스 +4.08%·삼성전자 +2.87%)는 올랐지만 그건 이 판정과 별개다.</p></article><article class="vd na"><div class="vd-h"><b>전력기기 — 상위10에 2종목 이상 든다</b><span class="vb na">해당없음</span></div><dl class="vd-b"><div><dt>전망</dt><dd><b>전력기기는 오늘 상승 상위10에 2종목 이상 들어 성립할 것으로 본다.</b> 미국 전기장비 +5.97%이고 GEV +8.63%·VRT +7.67%·BE +7.78%가 동반 급등했다. <b>판정 기준 — 마감 상승 상위10에 같은 테마 2종목 이상이면 적중.</b> 1종목 이하면 미국 강세가 국내 전력주로 전이되지 않은 날로 기록한다.</dd></div><div><dt>실제</dt><dd><b>채점 대기 — 거래대금 상위10 소스가 없다.</b> [0177] 봇 파일·티마 캡처 모두 없음.</dd></div></dl><p class="note">캡처를 받으면 채점한다. 전력기기 개별 종목 등락도 이번 갱신에서는 확인하지 않았다.</p></article></div>
+      <p class="note">이 대조가 쌓여야 적중률을 말할 수 있다. 오늘이 <b>표본 1건</b>이다.</p>
+    </article>
   </div>
 
   </div>
