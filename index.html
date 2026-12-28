@@ -379,7 +379,7 @@ footer a{color:#6f61c4;text-decoration:none;margin-right:10px}
 <main class="main">
   <div class="top">
     <h1>12/28(월) 시황</h1>
-    <div class="meta">작성 2026-12-28T07:16:35+09:00</div>
+    <div class="meta">작성 2026-12-28T16:20:00+09:00</div>
   </div>
 
   <div class="cols">
@@ -457,7 +457,7 @@ footer a{color:#6f61c4;text-decoration:none;margin-right:10px}
         <span style="flex:2 1 0;font-size:11px;font-weight:800;color:#9a9eb0;letter-spacing:.05em">전일시황</span>
         <span style="flex:3 1 0;font-size:11px;font-weight:800;color:#9a9eb0;letter-spacing:.05em">금일시황</span>
       </div>
-      <div class="mchips"><div class="mchip"><span class="mc-n">코스피</span><b class="mc-v up">+0.44%</b></div><div class="mchip"><span class="mc-n">코스닥</span><b class="mc-v down">-0.45%</b></div><div class="mchip"><span class="mc-n">야간선물</span><b class="mc-v down">-0.24%</b></div><div class="mchip dash"><span class="mc-n">코스피</span><b class="mc-v">장마감전</b></div><div class="mchip dash"><span class="mc-n">코스닥</span><b class="mc-v">장마감전</b></div></div>
+      <div class="mchips"><div class="mchip"><span class="mc-n">코스피</span><b class="mc-v up">+0.44%</b></div><div class="mchip"><span class="mc-n">코스닥</span><b class="mc-v down">-0.45%</b></div><div class="mchip"><span class="mc-n">야간선물</span><b class="mc-v down">-0.24%</b></div><div class="mchip"><span class="mc-n">코스피</span><b class="mc-v down">-2.05%</b></div><div class="mchip"><span class="mc-n">코스닥</span><b class="mc-v up">+0.06%</b></div></div>
       <p class="note"><b>코스피200 야간선물</b> 794.85 (-1.90, -0.24%) — 저가 793.75 · 고가 803.55 · 주간 종가 796.75 아래로 밀린 채 마감했다. 갭다운 출발 가능성을 시사한다 — 시가 추격·물타기보다 시가 이후 흐름을 먼저 본다.</p>
     </article>
 
@@ -491,21 +491,61 @@ footer a{color:#6f61c4;text-decoration:none;margin-right:10px}
     </article>
 
     
-    <div class="pending"><div class="ic">🕒</div>
-      <b>아직 장이 끝나지 않았습니다</b>
-      <p>아침 갱신(12/28, 예약 지연으로 07:12 시작). 12/11~12/24 거래대금 상위10·티마가 없어 국내 성립 테마를 판정할 수 없고, 1순위는 비워 둔다. 야간선물은 12/25 06:00 값이라 주말 뉴스가 반영되지 않았다. 경고: 수급 종가베팅 데이터 기준일이 2026-09-18로 석 달 넘게 밀려 있어 오늘 매매에 쓸 수 없다(3_장후.bat 실행 필요).</p></div>
+    <article class="card" style="--ac:#8478d3">
+      <div class="card-h"><span class="badge a">마감</span><h3>지수 · 선물</h3>
+        <small>2026-12-28 15:30</small></div>
+      <ul class="idxl"><li><span>코스피</span><b>5,139.09</b><span class="down">-2.05%</span><i class="gap">-36%</i></li><li><span>코스닥</span><b>737.70</b><span class="up">+0.06%</span><i class="gap">-20%</i></li><li><span>코스피200</span><b>784.95</b><span class="down">-2.32%</span></li></ul>
+      <div class="rng" style="margin-top:14px;padding-top:11px;border-top:1px solid var(--line)">
+        <div class="rng-lbl" style="margin:0"><span>코스피200 주간선물</span>
+          <b>778.70 (-18.05, -2.27%)</b></div>
+      </div>
+      <p class="note">eSignal 주간선물 <b>778.70(-18.05, -2.27%)</b>, 시가 785.50·고가 794.65·저가 775.70, 전일종가 796.75 (갱신 15:45, 추정 도출값). 갭은 시가 vs 전일종가 = <b>-1.41% 갭다운</b>. 장중 794.65까지 되돌렸다가 시가 아래로 끝났다. 796.75-18.05=778.70 역산 일치. 전일종가는 12/24 마감 때 적은 796.70과 0.05 다르다.</p>
+    </article>
 
-    <div class="card slot"><div class="card-h"><span class="badge w">대기</span><h3>마감 후 자동 수집</h3></div><ul class="slotlist"><li>코스피·코스닥 종가 / 등락률 / 120일 위치 / 트리거</li><li>0177 거래대금 상위 10 + 테마 분류</li><li>테마가 오르내린 이유</li><li>코스피200 주간선물</li></ul><p class="note">지금도 자동으로 걷히는 항목이다. 마감 후 실행하면 바로 채워진다.</p></div>
+    
+    <article class="card" style="--ac:#1c1b2e">
+      <div class="card-h"><span class="badge d">대기 — 소스 없음</span><h3>거래대금순 상위 10 (양봉) · 주도주</h3>
+        <small>대기</small></div>
+      <div class="verdict"><span class="vlbl">주도 테마</span></div>
+      <table class="k7"><thead><tr><th class="rn">#</th><th>종목</th><th class="pc">등락률</th>
+        <th class="vl">거래대금(억)</th><th class="th">테마</th></tr></thead><tbody></tbody></table>
+      <p class="note"><b>판정 규칙</b> · 거래대금 상위 10(양봉만, 음봉 제외) 안에 같은 테마 2종목 이상이면 테마 성립,
+        그 안 거래대금 1위 딱 하나가 주도주.
+        <br>
+        캡처 시각 · 대기 — 캡처 없음<br>
+        <b>주의</b> · 16:1x 기준 [0177] 봇 파일(data/market/2026-12-28.json)이 없고(최신 파일 2026-08-27) 티마 캡처도 없어 비워 둔다. 캡처를 받으면 상위10을 세운다.</p>
+    </article>
+
+    <article class="card" style="--ac:#5b4cb0">
+      <div class="card-h"><span class="badge a">세부</span><h3>테마별 종목</h3></div>
+      <table class="k7 tgt"><tbody></tbody></table>
+      <p class="note">테마 안 순서는 상승률 내림차순. 진한 줄이 상위 10 진입 종목.<br>
+        장중에 캡처한 테마 데이터는 가격·등락률이 종가와 조금 다르다.</p>
+    </article>
+
+    <div class="card slot"><div class="card-h"><span class="badge w">대기</span><h3>인포스탁 테마 미수집</h3></div><ul class="slotlist"><li>테마별 등락률 · 거래대금</li><li>테마가 오르내린 이유</li></ul><p class="note"><b>주도테마 판정 대기.</b> 거래대금 상위10 소스([0177] 봇 파일·티마 캡처)가 없다. 참고로 인포스탁 홈의 HOT 테마(16:1x 열람)는 요소수 +9.59%·희귀금속(희토류 등) +9.11%·오가노이드 +8.31%·모더나 +5.60%·의료AI +4.84% 순이다. 등락률만 있어 성립 판정에는 쓰지 않는다. 희토류는 미국 반도체 수출통제법 발효 전망에 중국이 반격을 예고하면서 올랐다. 특징테마 당일분은 아직 올라오지 않았다(최신 12/24).</p></div>
 
     
 
-    <div class="card slot"><div class="card-h"><span class="badge w">대기</span><h3>전망 대조</h3></div><ul class="slotlist"><li>코스피 — 보합권에서 출발한다</li><li>SK하이닉스 — 전일 대비 하락 마감한다</li><li>2차전지 — LG에너지솔루션·에코프로비엠이 함께 오른다</li><li>로봇 — 레인보우로보틱스가 상승 마감한다</li></ul><p class="note">전망과 실제를 같은 날짜에 나란히 남겨야 적중률이 계산된다.</p></div>
+    <article class="card" style="--ac:#2e1f5e">
+      <div class="card-h"><span class="badge a">관전포인트</span><h3>오늘 정리</h3></div>
+      <ul class="watch"><li><b>코스피 -2.05%(5,139.09), 코스닥 +0.06%(737.70).</b> 개인이 2조원 넘게 팔았고 기관과 외국인은 순매수했다. 금액은 집계 시점에 따라 다르다. 뉴스핌은 개인 -2조 2,036억·기관 +1조 9,415억·외국인 +3,483억원, 아시아경제는 개인 -2조 1,699억·기관 +1조 7,003억·외국인 +5,503억원으로 적었다.</li><li><b>오늘 확인한 종목 중 가장 강한 쪽은 희토류였다.</b> 유니온머티리얼 +29.92%(상한가)·LS에코에너지 +21.78%·유니온 +20.07%·현대비앤지스 +19.70%·삼화전자 +12.12%·미래나노텍 +10.39%. 아침 관심종목에 적은 기준(유니온과 LS에코에너지 동반 상승)을 채웠다. 다만 유니온머티리얼은 상한가(12/23), -15.74%(12/24), 상한가(오늘)를 오갔고, 시가부터 상한가라 정규장에서 살 틈이 거의 없었다.</li><li><b>보안주는 안랩이 +14.53%로 끌었다.</b> 한컴위드 +6.65%·드림시큐리티 +3.79%·지니언스 +3.47%·LG씨엔에스 +1.24%가 올랐고 엑스게이트 -2.21%·삼성에스디에스 -0.82%는 내렸다. 제약·바이오도 리가켐바이오 +4.86%·셀트리온 +4.72%·에스티팜 +4.16%로 강했다.</li><li><b>지난주 강했던 현대차그룹이 되밀렸다.</b> 현대차 -4.75%·현대오토에버 -4.00%·기아 -2.33%·현대모비스 -2.17%. 원전(두산에너빌리티 -2.91%·현대건설 -2.76%·한전기술 -2.31%)과 송배전(대한전선 -2.17%·HD현대일렉트릭 -1.99%·LS ELECTRIC -1.86%)도 내렸다.</li><li><b>아침 전망 4건 중 3건 적중.</b> 시가 전망이 틀렸고, 로봇은 맞았지만 테마로 번지지 않았다. 주도테마·주도주는 거래대금 상위10 자료가 없어 판정하지 못했다. <b>내일(12/29)은 배당락이다.</b> 대신증권은 코스피 이론 낙폭을 1.15%로 추산했다. 내일 지수 하락분은 이만큼 빼고 읽는다.</li></ul>
+    </article>
+
+    
+
+    <article class="card" style="--ac:#f5a623">
+      <div class="card-h"><span class="badge b">대조</span><h3>아침 전망 vs 실제</h3>
+        <small>3/4 적중</small></div>
+      <div class="vds"><article class="vd miss"><div class="vd-h"><b>코스피 — 보합권에서 출발한다</b><span class="vb miss">빗나감</span></div><dl class="vd-b"><div><dt>전망</dt><dd><b>코스피는 전일 종가(5,246.43)의 ±0.5% 안에서 시작할 것으로 본다.</b> 야간선물은 -0.24%(794.85)로 거의 제자리였고, S&P +0.71% 상승과 SOX -0.90% 하락이 엇갈렸다. 배당을 노린 매수와 양도세 회피 매도도 오늘 함께 나온다. <b>판정 기준 — 시가가 5,220.20~5,272.66 안이면 적중.</b> 야간선물이 주말 뉴스를 담지 못해 확신은 낮다. 5,220 아래로 열리면 수출통제법을 악재로 읽은 것이니 반도체 신규 매수를 접는다.</dd></div><div><dt>실제</dt><dd><b>빗나감 — 코스피 시가는 5,173.20(-1.40%)으로 예상 범위 하단 5,220.20보다 47포인트 낮았다.</b> 고가 5,234.55, 종가 5,139.09(-2.05%).</dd></div></dl><p class="note">12/25 새벽 야간선물(-0.24%)에 주말 뉴스가 빠져 있던 것이 그대로 오차가 됐다. 다만 '5,220 아래로 열리면 반도체 신규 매수를 접는다'는 대응은 맞았다. SK하이닉스는 시가 1,148,000보다도 1.22% 낮게 끝났다.</p></article><article class="vd hit"><div class="vd-h"><b>SK하이닉스 — 전일 대비 하락 마감한다</b><span class="vb hit">적중</span></div><dl class="vd-b"><div><dt>전망</dt><dd><b>SK하이닉스는 전일 종가(1,178,000)보다 낮게 마감할 것으로 본다.</b> 미국에서 ADR이 -2.40%, MU가 -1.41%로 내렸고 수출통제법은 서명 없이 발효될 전망이다. <b>판정 기준 — 종가 < 1,178,000이면 적중.</b> '서명 거부' 제목에 시가가 뜰 수 있지만 따라 사지 않는다. 종가까지 1,178,000을 지키면 악재가 이미 반영된 것으로 보고 하락 전망을 버린다.</dd></div><div><dt>실제</dt><dd><b>적중 — SK하이닉스 1,134,000(-3.74%)으로 전일 종가 1,178,000을 밑돌았다.</b> 시가 1,148,000, 장중 1,125,000~1,165,000.</dd></div></dl><p class="note">삼성전자 -2.72%·SK스퀘어 -3.36%·한미반도체 -4.12%·주성엔지니어링 -4.01%도 함께 내렸다. 개인이 팔고 외국인과 기관이 받은 하락이다.</p></article><article class="vd hit"><div class="vd-h"><b>2차전지 — LG에너지솔루션·에코프로비엠이 함께 오른다</b><span class="vb hit">적중</span></div><dl class="vd-b"><div><dt>전망</dt><dd><b>LG에너지솔루션과 에코프로비엠은 둘 다 상승 마감할 것으로 본다.</b> 중국이 내년 배터리 생산능력을 조절하고 1월부터 수출 부가세 환급도 없앤다. 두 종목은 12/24에 -3.15%·-1.26%로 내려 부담도 덜하다. <b>판정 기준 — 종가가 338,500과 94,300보다 둘 다 높으면 적중.</b> 감축 규모가 정해지지 않은 정책이라, 시가만 뜨고 밀리면 뉴스로 끝난 것으로 보고 추격하지 않는다.</dd></div><div><dt>실제</dt><dd><b>적중 — LG에너지솔루션 342,000(+1.03%), 에코프로비엠 96,800(+2.65%)으로 둘 다 올랐다.</b></dd></div></dl><p class="note">둘 다 전일 종가 아래(336,000·92,800)에서 출발해 올라왔다. 업종 전체로 번지지는 않았다. 엘앤에프 +0.90%·에코프로 +0.29%는 올랐고 삼성SDI -1.64%·SK이노베이션 -0.43%는 내렸다.</p></article><article class="vd hit"><div class="vd-h"><b>로봇 — 레인보우로보틱스가 상승 마감한다</b><span class="vb hit">적중</span></div><dl class="vd-b"><div><dt>전망</dt><dd><b>레인보우로보틱스는 전일 종가(536,000)보다 높게 마감할 것으로 본다.</b> 미국 휴머노이드 로봇주 애질리티가 +22.83% 올랐고, 국내에서도 12/24에 현대모비스 +3.60%·현대차 +3.16%로 CES 기대가 먼저 붙었다. <b>판정 기준 — 종가 > 536,000이면 적중.</b> 이 종목은 지난주 +1.71%에 그쳐 현대차(+19.82%)보다 덜 올랐다. 미국 신호가 한 종목뿐이라 강도는 보통이다. 현대모비스가 함께 오르지 않으면 테마가 아니라 개별 움직임으로 보고 매수하지 않는다.</dd></div><div><dt>실제</dt><dd><b>적중 — 레인보우로보틱스 539,000(+0.56%)으로 전일 종가 536,000을 넘겼다.</b> 장중 557,000까지 올랐다가 상승분 대부분을 반납했다.</dd></div></dl><p class="note">기준만 겨우 넘었다. 함께 올라야 한다던 현대모비스는 -2.17%였고 현대차 -4.75%·LG전자 -4.39%도 내렸다. 로보티즈(+7.91%)만 강했다. 아침에 적은 조건대로면 테마가 아니라 개별 움직임이라 매수하지 않는 자리다.</p></article></div>
+      <p class="note">이 대조가 쌓여야 적중률을 말할 수 있다. 오늘이 <b>표본 1건</b>이다.</p>
+    </article>
   </div>
 
   </div>
 
   <footer>
-    출처 · <a href="https://finance.yahoo.com/" target="_blank" rel="noopener">Yahoo Finance (chart API 일봉)</a><a href="https://finviz.com/groups.ashx?g=industry&amp;v=140&amp;o=-perf1d" target="_blank" rel="noopener">Finviz 업종별 등락 (Change %)</a><a href="https://www.hankyung.com/globalmarket" target="_blank" rel="noopener">한국경제 글로벌마켓</a><a href="https://esignal.co.kr/kospi200-futures-night/" target="_blank" rel="noopener">eSignal 야간선물</a><a href="https://m.news.nate.com/view/20261228n02300" target="_blank" rel="noopener">한국경제TV 수출통제법 (네이트)</a><a href="https://biz.newdaily.co.kr/site/data/html/2026/12/27/2026122750020.html" target="_blank" rel="noopener">뉴데일리 (로이터 인용)</a><a href="https://www.hankyung.com/article/2026122740911" target="_blank" rel="noopener">한국경제 중국 배터리 구조조정</a><a href="https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html" target="_blank" rel="noopener">CNBC 12/24</a><a href="https://www.ebn.co.kr/news/articleView.html?idxno=1735204" target="_blank" rel="noopener">EBN 뉴욕마감 12/24</a><a href="https://www.usnews.com/news/top-news/articles/2026-12-23/us-energy-department-proposes-rule-to-restrict-foreign-equipment-on-power-grid" target="_blank" rel="noopener">Reuters 전력기기 규칙안</a><a href="https://www.news1.kr/finance/general-stock/6398537" target="_blank" rel="noopener">뉴스1 주간 전망</a><a href="https://www.investing.com/news/stock-market-news/why-is-agility-robotics-stock-surging-today-93CH-5103924" target="_blank" rel="noopener">Investing.com 애질리티</a><a href="https://www.hankyung.com/article/2026122411216" target="_blank" rel="noopener">한국경제 주간 수급</a><br>
+    출처 · <a href="https://finance.yahoo.com/" target="_blank" rel="noopener">Yahoo Finance (chart API 일봉)</a><a href="https://finviz.com/groups.ashx?g=industry&amp;v=140&amp;o=-perf1d" target="_blank" rel="noopener">Finviz 업종별 등락 (Change %)</a><a href="https://www.hankyung.com/globalmarket" target="_blank" rel="noopener">한국경제 글로벌마켓</a><a href="https://esignal.co.kr/kospi200-futures-night/" target="_blank" rel="noopener">eSignal 야간선물</a><a href="https://m.news.nate.com/view/20261228n02300" target="_blank" rel="noopener">한국경제TV 수출통제법 (네이트)</a><a href="https://biz.newdaily.co.kr/site/data/html/2026/12/27/2026122750020.html" target="_blank" rel="noopener">뉴데일리 (로이터 인용)</a><a href="https://www.hankyung.com/article/2026122740911" target="_blank" rel="noopener">한국경제 중국 배터리 구조조정</a><a href="https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html" target="_blank" rel="noopener">CNBC 12/24</a><a href="https://www.ebn.co.kr/news/articleView.html?idxno=1735204" target="_blank" rel="noopener">EBN 뉴욕마감 12/24</a><a href="https://www.usnews.com/news/top-news/articles/2026-12-23/us-energy-department-proposes-rule-to-restrict-foreign-equipment-on-power-grid" target="_blank" rel="noopener">Reuters 전력기기 규칙안</a><a href="https://www.news1.kr/finance/general-stock/6398537" target="_blank" rel="noopener">뉴스1 주간 전망</a><a href="https://www.investing.com/news/stock-market-news/why-is-agility-robotics-stock-surging-today-93CH-5103924" target="_blank" rel="noopener">Investing.com 애질리티</a><a href="https://www.hankyung.com/article/2026122411216" target="_blank" rel="noopener">한국경제 주간 수급</a><a href="https://www.newspim.com/news/view/20261228000911" target="_blank" rel="noopener">뉴스핌 마감시황 12/28</a><a href="https://view.asiae.co.kr/article/2026122815494349554" target="_blank" rel="noopener">아시아경제 마감 12/28</a><a href="https://news.nate.com/view/20261228n21297" target="_blank" rel="noopener">네이트 마감시황 12/28</a><a href="https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612280078" target="_blank" rel="noopener">한국경제TV 희토류 12/28</a><a href="https://esignal.co.kr/kospi200-futures/" target="_blank" rel="noopener">eSignal 주간선물</a><a href="https://infostock.co.kr/" target="_blank" rel="noopener">인포스탁 홈 (HOT 테마)</a><br>
     교집합 판정은 "국내 주도 테마와 밤사이 미국 강세 섹터가 겹치면 힘을 받는다"는 <b>가설</b>을
     적용한 것이며, 아직 데이터로 검증되지 않았다. 이 페이지는 투자 자문이 아니다.
   </footer>
